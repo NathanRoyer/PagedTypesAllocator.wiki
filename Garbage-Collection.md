@@ -43,4 +43,5 @@ Referencing them has the same effect as referencing their final parent.
 ## Diagram
 
 This diagram illustrates the use of both modes.
+
 [TODO]
