@@ -24,7 +24,7 @@ in some scenarios but it has [limitations](https://en.wikipedia.org/wiki/Garbage
 Instead, LibPTA stores the referencers as a
 chain of pointers. They form a circuit: fields
 that reference autonomous objects receive a
-special treatment from LibPTA: you need to use
+special treatment from LibPTA; you have to use
 the API to assign values to them, but this is
 a pretty efficient system.
 
