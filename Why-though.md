@@ -1,0 +1,1 @@
+My previous attempts at making programming languages were abandonned because of conceptual mistakes in either the Garbage collector or the allocation mechanism. I chose to make the allocator a separate library now that I realize the complexity this represents alone.
