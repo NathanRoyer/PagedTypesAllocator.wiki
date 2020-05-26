@@ -35,7 +35,7 @@ The type creation sequence may change in the future.
 
 Currently it is as follows:
 * The client must know the size of the new data type.
-* The client must know the number of non*primitive fields.
+* The client must know the number of nested fields.
 * It must also know the number of Referencing fields.
 
 	See [Garbage Collection] for an explanation on Referencing fields.
